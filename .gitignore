@@ -1,0 +1,45 @@
+# Environment variables (never commit real secrets)
+.env
+.env.*
+backend/.env
+backend/.env.*
+frontend/.env
+frontend/.env.*
+*.local
+!.env.example
+!backend/.env.example
+!frontend/.env.example
+
+# Python & Virtual Environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+ENV/
+backend/.venv/
+backend/venv/
+.pytest_cache/
+
+# Storage, Vector DB & Local Databases
+backend/chroma_db/
+backend/uploads/
+*.db
+*.sqlite
+*.sqlite3
+backend/*.db
+backend/*.sqlite3
+
+# Node / Frontend Build & Vercel
+node_modules/
+frontend/node_modules/
+frontend/dist/
+*.tsbuildinfo
+.vercel/
+frontend/.vercel/
+
+# Logs & OS
+*.log
+.DS_Store
+Thumbs.db
